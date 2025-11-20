@@ -1,0 +1,17 @@
+id: 24fb0400-37e9-4d3a-b3ea-3e9462c5cae8
+type: application
+interactions:
+- targetId: 4c5bac81-60fb-4043-98f3-df22bcf03df7
+  type: domain
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    1824b7e0-b66e-4d9a-9554-ba35010084e0:
+      x: 140.5
+      y: 81
+name: NewApplication
+author: CodeArchitects
+baseApiUrl: ca/baseapi
+description: Application layer

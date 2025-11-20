@@ -1,0 +1,20 @@
+id: 0d6b35c0-d8c1-4e3c-9338-d5ed27f91456
+type: gateway
+interactions:
+- targetId: fabfd79c-996b-4d64-b48d-8f6c379e35e4
+  type: service
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    406ad1c7-eba6-4feb-8988-d161cc37c51e:
+      x: 126
+      y: 125.5
+    fabfd79c-996b-4d64-b48d-8f6c379e35e4:
+      x: 1235.5
+      y: 125.5
+port: 10000
+proxy: envoy
+name: NewGateway
+description: Envoy gateway

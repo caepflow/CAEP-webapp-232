@@ -1,0 +1,11 @@
+id: 79c595e2-48e7-4492-b535-ffe1aeeb8766
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    119fe589-895c-4d86-a55c-56b54db4fc19:
+      x: 87.5
+      y: 175
+name: browse
+description: Navigation state

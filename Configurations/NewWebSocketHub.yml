@@ -1,0 +1,14 @@
+id: 201b4d82-3096-4c05-8221-8b35de8883aa
+type: web-socket-hub
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    fabfd79c-996b-4d64-b48d-8f6c379e35e4:
+      x: 702.5
+      y: 422
+name: NewWebSocketHub
+description: SignalR operations
+children:
+- id: 236a8549-13fe-4e0e-9a57-766868225e45
+  type: web-socket-operation

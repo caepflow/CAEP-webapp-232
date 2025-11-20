@@ -1,0 +1,17 @@
+id: 236a8549-13fe-4e0e-9a57-766868225e45
+type: web-socket-operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    201b4d82-3096-4c05-8221-8b35de8883aa:
+      x: 391.19683481701287
+      y: 94.61275964391693
+method: websocket_subscription
+name: NewWebSocketOperation
+parameters:
+- type: string
+  description: New Parameter
+  direction: out
+  name: message
+description: SignalR message
